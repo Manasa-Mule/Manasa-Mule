@@ -23,14 +23,23 @@ I'm an Information Technology student passionate about learning new technologies
 
 ### 🚀 Projects
 
-**1. BookNest**
-- MERN Stack based book management project.
+**🌱 1. AgriLink – Smart Agriculture Platform**
+- An ML-based smart agriculture platform designed to support farmers with technology-driven solutions.
+- Focuses on improving agricultural decision-making and providing useful farming insights.
+- **Technologies:**
+- Python, Streamlit, Machine Learning.
 
-**2. Toxic Trails**
-- Academic project focused on industrial pollution awareness.
+**📚 2. BookNest – Online Book Management System**
+- A MERN Stack-based web application developed to manage books through an interactive user interface.
+- Provides a web-based platform for book-related management.
+- **Technologies:**
+- MongoDB, Express.js, React.js, Node.js.
 
-**3. Eco Watch**
-- Web-based environmental monitoring project.
+**🏭 3. Toxic Trails – Confronting the Crisis of Industrial Pollution**
+- An academic project focused on creating awareness about industrial pollution and its environmental impact.
+- Aims to highlight pollution-related challenges through a web-based project.
+- **Technologies:**
+-  HTML, CSS, Python.
 
 ---
 
@@ -53,7 +62,6 @@ I'm an Information Technology student passionate about learning new technologies
 
 ### 🤝 Connect With Me
 
-- ### 🤝 Connect With Me
 
 <p align="left">
 <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/manasa-mule-740582378/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>
