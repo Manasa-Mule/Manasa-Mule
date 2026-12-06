@@ -5,10 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=B.Tech+Information+Technology+Student;Aspiring+Software+Developer;Exploring+.NET+Full+Stack+Development;Building+Projects+and+Learning+Every+Day" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Manasa-Mule&label=Profile%20Views&color=blueviolet&style=flat" />
-</p>
-
 ---
 
 ## 💫 About Me
@@ -89,19 +85,23 @@ An academic project focused on industrial pollution and its environmental impact
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manasa-Mule&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manasa-Mule&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" />
 </p>
 
+
 ---
+
 
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Manasa-Mule&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Manasa-Mule&theme=tokyonight&no-frame=true&margin-w=10&row=1&column=6" width="100%" />
 </p>
+
 
 ---
 
