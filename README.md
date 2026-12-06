@@ -21,11 +21,17 @@
 
 ---
 
+
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,html,css,js,react,nodejs,express,mongodb,mysql,dotnet,git,github,vscode&perline=5" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,html,css,js&perline=6" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql&perline=5" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=dotnet,git,github,vscode&perline=5" />
 </p>
+
 
 ---
 
@@ -66,10 +72,12 @@ An academic project focused on industrial pollution and its environmental impact
 
 ## 📊 GitHub Analytics
 
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Manasa-Mule&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manasa-Mule&layout=donut&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Manasa-Mule&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Manasa-Mule&layout=donut&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ---
 
@@ -103,10 +111,10 @@ An academic project focused on industrial pollution and its environmental impact
   <a href="https://github.com/Manasa-Mule">
     <img src="https://skillicons.dev/icons?i=github" width="45" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/manasa-mule-740582378/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
   </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  <a href="mailto:manasamule317@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="45" />
   </a>
 </p>
