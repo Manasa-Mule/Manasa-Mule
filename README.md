@@ -86,21 +86,27 @@ An academic project focused on industrial pollution and its environmental impact
 ---
 
 
-## 📈 Contribution Activity
+
+## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Manasa-Mule&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" />
+  <img src="https://raw.githubusercontent.com/Manasa-Mule/Manasa-Mule/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </p>
+
 
 
 ---
 
 
+
 ## 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Manasa-Mule&theme=tokyonight&no-frame=true&margin-w=10&row=1&column=6" width="100%" />
+  <a href="https://github.com/Manasa-Mule?tab=achievements">
+    <img src="https://img.shields.io/badge/View-GitHub%20Achievements-blueviolet?style=for-the-badge&logo=github" />
+  </a>
 </p>
+
 
 
 ---
