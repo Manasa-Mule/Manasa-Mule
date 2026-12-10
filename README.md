@@ -20,13 +20,32 @@
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,html,css,js&perline=6" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql&perline=5" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=dotnet,git,github,vscode&perline=5" />
-</p>
+### 💻 Programming Languages
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=java,python,c,js&perline=4](https://skillicons.dev/icons?i=java,python,c,js\&perline=4)" /> \</p>
+
+### 🎨 Frontend Development
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,react&perline=3](https://skillicons.dev/icons?i=html,css,react\&perline=3)" /> \</p>
+
+### ⚙️ Backend Development
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,dotnet&perline=3](https://skillicons.dev/icons?i=nodejs,express,dotnet\&perline=3)" />
+\</p>
+
+### 🗄️ Databases
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql&perline=2](https://skillicons.dev/icons?i=mongodb,mysql\&perline=2)" />
+\</p>
+
+### 🔧 Tools & Platforms
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode&perline=3](https://skillicons.dev/icons?i=git,github,vscode\&perline=3)" />
+\</p>
+
 
 
 ---
