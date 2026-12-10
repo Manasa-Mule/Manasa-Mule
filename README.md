@@ -16,49 +16,24 @@
 - 🎯 Focused on improving my technical skills
 
 ---
+
+
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=java,python,c,js](https://skillicons.dev/icons?i=java,python,c,js)" /> \</p>
+![Programming Languages](https://skillicons.dev/icons?i=java,python,c,js)
 
 ### 🎨 Frontend Development
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,react)
 
 ### ⚙️ Backend Development
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,dotnet](https://skillicons.dev/icons?i=nodejs,express,dotnet)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,dotnet)
 
 ### 🗄️ Databases
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" />
-\</p>
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql)
 
 ### 🔧 Tools & Platforms
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
-
-
-### 🗄️ Databases
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql&perline=2](https://skillicons.dev/icons?i=mongodb,mysql\&perline=2)" />
-\</p>
-
-### 🔧 Tools & Platforms
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode&perline=3](https://skillicons.dev/icons?i=git,github,vscode\&perline=3)" />
-\</p>
-
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
 
 
 ---
