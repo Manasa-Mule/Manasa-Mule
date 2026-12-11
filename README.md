@@ -15,8 +15,6 @@
 - 🎯 Focused on improving my technical skills
 
 ---
-
-
 ## 🛠️ Tech Stack
 
 ### 💻 Programming Languages
