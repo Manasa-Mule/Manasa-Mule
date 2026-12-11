@@ -47,7 +47,6 @@ A smart agriculture platform designed to support farmers through technology-driv
 - 📈 Market information and profit-related insights
 
 **Tech Stack:** Python | Streamlit
-
 ### 📚 BookNest – MERN Stack Application
 
 A web-based book management application developed using the MERN stack.
