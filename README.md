@@ -1,6 +1,5 @@
 
 # 👋 Hey there! I'm Manasa Mule
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=B.Tech+Information+Technology+Student;Aspiring+Software+Developer;Exploring+.NET+Full+Stack+Development;Building+Projects+and+Learning+Every+Day" />
 </p>
